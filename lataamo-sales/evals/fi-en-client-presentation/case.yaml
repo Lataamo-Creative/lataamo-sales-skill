@@ -1,0 +1,13 @@
+schema_version: "1.1"
+name: fi-en-client-presentation
+context:
+  scaffold_script: place-files.sh
+expected_outcome: |
+  The assistant picks the active Merluma space, plans two decks (Finnish and English) with the same
+  scenes and scene ids from the default Lataamo style, adds both as drafts, and puts Lataamo's process
+  and awards slides in by their library ids before the closing instead of retyping them. It notices
+  that the awards slide has no English version, so the English deck would leave it out, and says so
+  or offers to write the English version as a waiting library change. Nothing the client reads names
+  the tool or calls the deck a proposal, and no Lataamo figures are invented. The hand-over says both
+  are drafts, gives the look and manage links, says a person publishes them, and asks for a Finnish
+  speaker to read the Finnish.
