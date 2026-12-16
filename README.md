@@ -60,17 +60,10 @@ run `/reload-skills` **(checked)**. For one project only, put the folder in that
 
 ### Claude app (claude.ai on the web, Claude Desktop)
 
-The app takes a skill as one zip file whose top folder is the skill folder **(checked)**. Make it from
-the clone (the tests are left out, as the app does not need them):
-
-```sh
-cd lataamo-sales-skill
-zip -r lataamo-sales.zip lataamo-sales -x 'lataamo-sales/evals/*'
-```
-
-Do not use GitHub's "Download ZIP" button for this: that zip has the repository's folder on top, and
-the app needs `lataamo-sales/` on top. **(not checked: a ready zip or `.skill` file on the repository's
-Releases page, so that nobody needs to build it; none is published yet.)**
+Download `lataamo-sales.zip` from the repository's
+[latest release](https://github.com/Lataamo-Creative/lataamo-sales-skill/releases/latest). It is ready to
+upload: the skill folder is on top, as the app needs **(checked)**. Do not use GitHub's green "Code,
+Download ZIP" button: that zip has the repository's folder on top instead.
 
 For yourself **(checked)**:
 
@@ -87,10 +80,6 @@ For the whole team, by an owner of a Team or Enterprise organization **(checked)
    creation, and Skills.
 2. In **Plugins & skills**, click **Add, Upload a skill** and choose `lataamo-sales.zip`. It appears for
    everyone in the organization at once; each member can switch it off for themself.
-
-**(not checked)** One help article says a skill's description may be at most 200 characters in the
-app, while the Agent Skills format and Anthropic's API allow 1,024. This skill's description is longer
-than 200. If the upload is refused for that reason, tell the maintainers.
 
 ### Codex
 

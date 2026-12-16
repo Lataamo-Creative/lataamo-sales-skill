@@ -1,6 +1,6 @@
 ---
 name: lataamo-sales
-description: Lataamo Creative's way of working in Lataamo Sales (sales.lataamoapp.com), the app that holds Lataamo's private client spaces, presentations built from templates, events, the shared slide library and viewing analytics. Use it whenever a Lataamo team member asks to make, change, translate or check a presentation or deck for a client, add material or an event to a client's space, put Lataamo's standard slides (process, team, references, awards) into a deck or edit the slide library, or asks who opened what and which slides held a client's attention, even when the app is not named. Use it too whenever the Lataamo Sales connector's tools are available (list_spaces, add_draft, set_running_order, save_library_slide, get_analytics), and when writing Finnish or English text that a Lataamo client will read.
+description: How Lataamo Creative works in Lataamo Sales (client spaces, presentations, events, slide library, analytics, FI/EN client text). Use for any Lataamo client deck or Lataamo Sales tool.
 compatibility: Needs the Lataamo Sales MCP connector (https://sales.lataamoapp.com/mcp), signed in as a member of the Lataamo team.
 ---
 
