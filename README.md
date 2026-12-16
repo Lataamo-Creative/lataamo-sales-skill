@@ -13,6 +13,8 @@ and where those facts come from.
 It is for members of the Lataamo team. It holds no client data, no passwords and no tokens, and runs no
 code: it is instructions only.
 
+For Lataamo Creative's internal use. No licence is granted to reuse it.
+
 ## What is in it
 
 ```
